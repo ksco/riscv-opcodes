@@ -7,9 +7,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 if len(sys.argv) > 1 and sys.argv[1] == "-box64":
-    from riscv_opcodes.box64_utils import print_decoder
+    from riscv_opcodes.box64_utils import main
 
-    print_decoder(sys.argv[2:])
+    main(sys.argv[2:])
 else:
     from riscv_opcodes.parse import main
 
